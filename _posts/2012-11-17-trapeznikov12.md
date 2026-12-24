@@ -27,6 +27,7 @@ lastpage: 474
 page: 459-474
 order: 459
 cycles: false
+bibtex_author: Trapeznikov, Kirill and Saligrama, Venkatesh and Casta{\~{n}}{\'{o}}n, David
 author:
 - family: Trapeznikov
   given: Kirill

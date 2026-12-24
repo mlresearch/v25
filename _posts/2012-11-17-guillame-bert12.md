@@ -26,6 +26,7 @@ lastpage: 174
 page: 159-174
 order: 159
 cycles: false
+bibtex_author: Guillame-Bert, Mathieu and Crowley, James L.
 author:
 - given: Mathieu
   family: Guillame-Bert

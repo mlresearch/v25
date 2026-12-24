@@ -26,6 +26,7 @@ lastpage: 15
 page: 1-15
 order: 1
 cycles: false
+bibtex_author: Abou-Moustafa, Karim T. and Ferrie, Frank P.
 author:
 - given: Karim T.
   family: Abou-Moustafa

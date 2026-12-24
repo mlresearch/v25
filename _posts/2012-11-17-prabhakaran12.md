@@ -25,6 +25,7 @@ lastpage: 364
 page: 349-364
 order: 349
 cycles: false
+bibtex_author: Prabhakaran, Sandhya and Metzner, Karin J. and B{\"{o}}hm, Alexander and Roth, Volker
 author:
 - given: Sandhya
   family: Prabhakaran
