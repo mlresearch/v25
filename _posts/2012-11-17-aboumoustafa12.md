@@ -14,6 +14,7 @@ abstract: Multivariate Gaussian densities are pervasive in pattern recognition a
   metrics lead to boosts in performance (at least 7%) when compared to other divergence
   measures.
 pdf: http://proceedings.mlr.press/v25/aboumoustafa12/aboumoustafa12.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: aboumoustafa12

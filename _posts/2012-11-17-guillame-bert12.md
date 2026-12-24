@@ -15,6 +15,7 @@ abstract: We introduce a temporal pattern model called Temporal Interval Tree As
   a metric to evaluate sets of temporal rules, compare the results with two other
   approaches and discuss the results.
 pdf: http://proceedings.mlr.press/v25/guillame-bert12/guillame-bert12.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: guillame-bert12

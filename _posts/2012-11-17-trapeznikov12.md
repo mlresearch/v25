@@ -16,6 +16,7 @@ abstract: In many classification systems, sensing modalities have different acqu
   work on synthetic, medical and explosives detection datasets. Our results demonstrate
   that substantial cost reduction without a significant sacrifice in accuracy is achievable.
 pdf: http://proceedings.mlr.press/v25/trapeznikov12/trapeznikov12.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: trapeznikov12
